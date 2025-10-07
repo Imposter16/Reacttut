@@ -4,13 +4,14 @@ import viteLogo from "/vite.svg";
 import "./App.css";
 
 function App() {
-  let [count, setCount] = useState(10);
+  const [count, setCount] = useState(0);
   // let count = 10;
   const addValue = () => {
     if (count >= 20) {
       return;
     }
     console.log("Value added by 1", setCount(count + 1));
+    // setCount((prevCount) => prevCount + 1); this line of code can inc the count by 2
   };
   const decreaseValue = () => {
     if (count > 0) {
